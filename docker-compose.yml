@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  cron_job:
+    build: .
+    volumes:
+      - .:/app
+    command: python script.py
+    restart: always

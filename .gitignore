@@ -1,0 +1,10 @@
+# 実行ログファイルはGitに含めない
+cron_test.txt
+
+# Pythonの一時キャッシュファイル
+__pycache__/
+*.pyc
+
+# OSのシステムファイル
+.DS_Store
+Thumbs.db
